@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Aquryu Vault - Log</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "background": "#f7f9fb",
+                      "surface-bright": "#f7f9fb",
+                      "tertiary-fixed-dim": "#ffb691",
+                      "on-tertiary-fixed": "#341100",
+                      "on-tertiary": "#ffffff",
+                      "wallet-gotyme": "#5029a7",
+                      "secondary-fixed-dim": "#adc6ff",
+                      "on-primary-fixed": "#00164e",
+                      "outline": "#757682",
+                      "on-secondary-fixed": "#001a42",
+                      "wallet-bdo": "#0032a0",
+                      "on-surface-variant": "#444651",
+                      "on-secondary-fixed-variant": "#004395",
+                      "on-error": "#ffffff",
+                      "inverse-on-surface": "#eff1f3",
+                      "on-tertiary-fixed-variant": "#773205",
+                      "on-secondary": "#ffffff",
+                      "inverse-primary": "#b6c4ff",
+                      "surface-container-highest": "#e0e3e5",
+                      "error": "#ba1a1a",
+                      "on-surface": "#191c1e",
+                      "status-trending-over": "#f59e0b",
+                      "surface": "#f7f9fb",
+                      "wallet-gcash": "#007dfe",
+                      "on-secondary-container": "#fefcff",
+                      "on-error-container": "#93000a",
+                      "secondary": "#0058be",
+                      "on-background": "#191c1e",
+                      "surface-variant": "#e0e3e5",
+                      "error-container": "#ffdad6",
+                      "on-tertiary-container": "#f39461",
+                      "wallet-bpi": "#c8102e",
+                      "status-over-budget": "#ef4444",
+                      "secondary-fixed": "#d8e2ff",
+                      "tertiary-fixed": "#ffdbcb",
+                      "surface-tint": "#4059aa",
+                      "surface-container-low": "#f2f4f6",
+                      "wallet-maya": "#22c55e",
+                      "surface-dim": "#d8dadc",
+                      "tertiary": "#4b1c00",
+                      "inverse-surface": "#2d3133",
+                      "status-on-track": "#10b981",
+                      "primary-fixed-dim": "#b6c4ff",
+                      "tertiary-container": "#6e2c00",
+                      "secondary-container": "#2170e4",
+                      "on-primary-fixed-variant": "#264191",
+                      "primary": "#00236f",
+                      "surface-container-high": "#e6e8ea",
+                      "on-primary-container": "#90a8ff",
+                      "surface-container": "#eceef0",
+                      "surface-container-lowest": "#ffffff",
+                      "primary-fixed": "#dce1ff",
+                      "outline-variant": "#c5c5d3",
+                      "primary-container": "#1e3a8a",
+                      "on-primary": "#ffffff"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "gutter-mobile": "1rem",
+                      "stack-lg": "2rem",
+                      "stack-sm": "0.5rem",
+                      "margin-mobile": "1.25rem",
+                      "bottom-nav-height": "72px",
+                      "stack-md": "1rem"
+              },
+              "fontFamily": {
+                      "body-md": [
+                              "Manrope"
+                      ],
+                      "label-sm": [
+                              "Manrope"
+                      ],
+                      "label-lg": [
+                              "Manrope"
+                      ],
+                      "hero-currency-mobile": [
+                              "Manrope"
+                      ],
+                      "headline-md": [
+                              "Manrope"
+                      ],
+                      "hero-currency": [
+                              "Manrope"
+                      ],
+                      "headline-lg": [
+                              "Manrope"
+                      ],
+                      "body-lg": [
+                              "Manrope"
+                      ]
+              },
+              "fontSize": {
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "24px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "label-sm": [
+                              "12px",
+                              {
+                                      "lineHeight": "16px",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "label-lg": [
+                              "14px",
+                              {
+                                      "lineHeight": "20px",
+                                      "letterSpacing": "0.01em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "hero-currency-mobile": [
+                              "40px",
+                              {
+                                      "lineHeight": "48px",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "headline-md": [
+                              "24px",
+                              {
+                                      "lineHeight": "32px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "hero-currency": [
+                              "48px",
+                              {
+                                      "lineHeight": "56px",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "headline-lg": [
+                              "32px",
+                              {
+                                      "lineHeight": "40px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "400"
+                              }
+                      ]
+              }
+            },
+          },
+        }
+    </script>
+<style>
+        /* Hide scrollbar for wallet chips */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;  /* IE and Edge */
+            scrollbar-width: none;  /* Firefox */
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background antialiased min-h-screen pb-bottom-nav-height pt-16 selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopAppBar -->
+<header class="fixed docked full-width top-0 z-50 bg-background dark:bg-background transition-all duration-300 shadow-sm shadow-[0_1px_2px_rgba(30,58,138,0.05)] w-full max-w-[720px] left-1/2 -translate-x-1/2">
+<div class="flex justify-between items-center px-margin-mobile h-16 w-full mx-auto">
+<div class="flex items-center gap-3">
+<img class="w-8 h-8 rounded-full object-cover border border-outline-variant" data-alt="A small, circular profile picture of a young professional in a light, modern corporate style. The background is a soft, solid pastel color. High resolution, well-lit, minimalist aesthetic consistent with a finance app." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAzo04edsyZVnwl82rTbHpNWWeWWhHvXaz5Fd-yGGGlYh-wC45TVFn-RSY5PX0TtJ1fcQl_-AciR8ce-5HbbVgWomMpIsruDLM1d1aVK9VTWDYqb9guhtoOwo6V7_EO3u3Y95HrBnfZipmcHjrlvQ9f-4-vHy7s1FAH9LRnOy_5L862pa9WyNOhSJwRuJ1UTzvgEdPqmQ5GCpXqofs3gPm6dVZx41ZMOOmAZ4Xjqz6WSWrESf2tLpiFMXnqSIXjJNGbDmZCg4e9ohIT"/>
+<h1 class="font-headline-md text-headline-md-mobile font-bold text-primary dark:text-on-primary-container tracking-tight">Aquryu Vault</h1>
+</div>
+<button aria-label="Notifications" class="w-10 h-10 flex items-center justify-center rounded-full text-on-surface-variant hover:bg-surface-container-low transition-colors">
+<span class="material-symbols-outlined text-2xl" style="font-variation-settings: 'FILL' 0;">notifications</span>
+</button>
+</div>
+</header>
+<main class="w-full max-w-[720px] mx-auto px-margin-mobile pt-stack-md flex flex-col gap-stack-lg">
+<!-- Hero Section -->
+<section class="flex flex-col gap-stack-sm pt-4">
+<div class="flex items-baseline gap-2">
+<h2 class="font-hero-currency-mobile text-hero-currency-mobile text-primary font-bold">₱48,200</h2>
+<span class="font-body-lg text-body-lg text-on-surface-variant">total</span>
+</div>
+<!-- Budget Line -->
+<div class="flex flex-col gap-2 mt-2 bg-surface-container-lowest p-4 rounded-xl border border-surface-container-high shadow-sm shadow-[0_2px_8px_rgba(30,58,138,0.04)]">
+<div class="flex justify-between items-end">
+<p class="font-body-md text-body-md text-on-surface">Spent ₱2,340 of ₱5,000 this week</p>
+<span class="font-label-sm text-label-sm text-status-on-track bg-status-on-track/10 px-2 py-0.5 rounded-full">On track</span>
+</div>
+<div class="h-1.5 w-full bg-surface-container-high rounded-full overflow-hidden">
+<div class="h-full bg-status-on-track rounded-full" style="width: 46%;"></div>
+</div>
+</div>
+</section>
+<!-- Wallet Chips (Horizontal Scroll) -->
+<section class="-mx-margin-mobile px-margin-mobile">
+<div class="flex gap-3 overflow-x-auto no-scrollbar pb-2 snap-x">
+<div class="snap-start shrink-0 flex flex-col gap-1 bg-surface-container-lowest border border-wallet-gcash/20 p-3 rounded-lg w-32 shadow-[0_4px_12px_rgba(0,125,254,0.08)]">
+<div class="w-2 h-2 rounded-full bg-wallet-gcash mb-1"></div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">GCash</span>
+<span class="font-label-lg text-label-lg text-on-surface">₱3,200</span>
+</div>
+<div class="snap-start shrink-0 flex flex-col gap-1 bg-surface-container-lowest border border-wallet-maya/20 p-3 rounded-lg w-32 shadow-[0_4px_12px_rgba(34,197,94,0.08)]">
+<div class="w-2 h-2 rounded-full bg-wallet-maya mb-1"></div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Maya</span>
+<span class="font-label-lg text-label-lg text-on-surface">₱1,500</span>
+</div>
+<div class="snap-start shrink-0 flex flex-col gap-1 bg-surface-container-lowest border border-wallet-bpi/20 p-3 rounded-lg w-32 shadow-[0_4px_12px_rgba(200,16,46,0.08)]">
+<div class="w-2 h-2 rounded-full bg-wallet-bpi mb-1"></div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">BPI</span>
+<span class="font-label-lg text-label-lg text-on-surface">₱42,000</span>
+</div>
+<div class="snap-start shrink-0 flex flex-col gap-1 bg-surface-container-lowest border border-outline-variant p-3 rounded-lg w-32 shadow-[0_4px_12px_rgba(30,58,138,0.04)]">
+<div class="w-2 h-2 rounded-full bg-on-surface-variant mb-1"></div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Cash</span>
+<span class="font-label-lg text-label-lg text-on-surface">₱500</span>
+</div>
+</div>
+</section>
+<!-- Category Grid -->
+<section class="flex flex-col gap-stack-md pb-24">
+<h3 class="font-headline-md text-headline-md-mobile text-on-background">Quick log</h3>
+<div class="grid grid-cols-4 md:grid-cols-4 gap-3">
+<button class="flex flex-col items-center justify-center gap-2 p-4 bg-surface-container-lowest rounded-xl border border-surface-container-high shadow-[0_4px_12px_rgba(30,58,138,0.04)] hover:bg-surface-container-low transition-all active:scale-95 group">
+<div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined">restaurant</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface">Food</span>
+</button>
+<button class="flex flex-col items-center justify-center gap-2 p-4 bg-surface-container-lowest rounded-xl border border-surface-container-high shadow-[0_4px_12px_rgba(30,58,138,0.04)] hover:bg-surface-container-low transition-all active:scale-95 group">
+<div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined">commute</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface">Transport</span>
+</button>
+<button class="flex flex-col items-center justify-center gap-2 p-4 bg-surface-container-lowest rounded-xl border border-surface-container-high shadow-[0_4px_12px_rgba(30,58,138,0.04)] hover:bg-surface-container-low transition-all active:scale-95 group">
+<div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined">coffee</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface">Coffee</span>
+</button>
+<button class="flex flex-col items-center justify-center gap-2 p-4 bg-surface-container-lowest rounded-xl border border-surface-container-high shadow-[0_4px_12px_rgba(30,58,138,0.04)] hover:bg-surface-container-low transition-all active:scale-95 group">
+<div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined">receipt_long</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface">Bills</span>
+</button>
+<button class="flex flex-col items-center justify-center gap-2 p-4 bg-surface-container-lowest rounded-xl border border-surface-container-high shadow-[0_4px_12px_rgba(30,58,138,0.04)] hover:bg-surface-container-low transition-all active:scale-95 group">
+<div class="w-10 h-10 rounded-full bg-error/10 flex items-center justify-center text-error group-hover:bg-error group-hover:text-on-error transition-colors">
+<span class="material-symbols-outlined">money_off</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface">Debt</span>
+</button>
+<button class="flex flex-col items-center justify-center gap-2 p-4 bg-surface-container-lowest rounded-xl border border-surface-container-high shadow-[0_4px_12px_rgba(30,58,138,0.04)] hover:bg-surface-container-low transition-all active:scale-95 group">
+<div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined">event_repeat</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface">Subs</span>
+</button>
+<button class="flex flex-col items-center justify-center gap-2 p-4 bg-surface-container-lowest rounded-xl border border-surface-container-high shadow-[0_4px_12px_rgba(30,58,138,0.04)] hover:bg-surface-container-low transition-all active:scale-95 group">
+<div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined">person</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface">Personal</span>
+</button>
+<button class="flex flex-col items-center justify-center gap-2 p-4 bg-surface-container-lowest rounded-xl border border-dashed border-outline-variant hover:bg-surface-container-low transition-all active:scale-95 text-on-surface-variant">
+<div class="w-10 h-10 flex items-center justify-center">
+<span class="material-symbols-outlined">add</span>
+</div>
+<span class="font-label-sm text-label-sm">More</span>
+</button>
+</div>
+</section>
+</main>
+<!-- Floating Microphone Button -->
+<button aria-label="Voice log" class="fixed bottom-[96px] right-margin-mobile w-14 h-14 bg-primary text-on-primary rounded-full flex items-center justify-center shadow-[0_8px_24px_rgba(0,35,111,0.3)] hover:scale-105 active:scale-95 transition-all z-40 max-w-[720px]" style="left: calc(50% + min(360px, 50vw) - 1.25rem - 3.5rem);">
+<span class="material-symbols-outlined text-2xl" style="font-variation-settings: 'FILL' 1;">mic</span>
+</button>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 w-full z-50 rounded-t-xl shadow-[0_-4px_12px_rgba(30,58,138,0.08)] bg-surface-container-lowest dark:bg-surface-dim shadow-lg left-1/2 -translate-x-1/2 max-w-[720px]">
+<div class="w-full h-bottom-nav-height flex justify-around items-center px-4 pb-safe">
+<a class="flex flex-col items-center justify-center bg-secondary-container text-on-secondary-container rounded-full px-4 py-1 hover:text-primary dark:hover:text-primary-fixed-dim scale-90 transition-transform duration-200" href="#">
+<span class="material-symbols-outlined mb-1" style="font-variation-settings: 'FILL' 1;">edit_note</span>
+<span class="font-label-sm text-label-sm">Log</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant px-4 py-1 hover:text-primary dark:hover:text-primary-fixed-dim transition-colors group" href="#">
+<span class="material-symbols-outlined mb-1 group-hover:scale-110 transition-transform">dashboard</span>
+<span class="font-label-sm text-label-sm">Dashboard</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant px-4 py-1 hover:text-primary dark:hover:text-primary-fixed-dim transition-colors group" href="#">
+<span class="material-symbols-outlined mb-1 group-hover:scale-110 transition-transform">analytics</span>
+<span class="font-label-sm text-label-sm">Reports</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant px-4 py-1 hover:text-primary dark:hover:text-primary-fixed-dim transition-colors group" href="#">
+<span class="material-symbols-outlined mb-1 group-hover:scale-110 transition-transform text-secondary">auto_awesome</span>
+<span class="font-label-sm text-label-sm">Wisp</span>
+</a>
+</div>
+</nav>
+</body></html>

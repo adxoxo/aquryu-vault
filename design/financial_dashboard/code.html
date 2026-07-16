@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Aquryu Vault - Dashboard</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "background": "#f7f9fb",
+                      "surface-bright": "#f7f9fb",
+                      "tertiary-fixed-dim": "#ffb691",
+                      "on-tertiary-fixed": "#341100",
+                      "on-tertiary": "#ffffff",
+                      "wallet-gotyme": "#5029a7",
+                      "secondary-fixed-dim": "#adc6ff",
+                      "on-primary-fixed": "#00164e",
+                      "outline": "#757682",
+                      "on-secondary-fixed": "#001a42",
+                      "wallet-bdo": "#0032a0",
+                      "on-surface-variant": "#444651",
+                      "on-secondary-fixed-variant": "#004395",
+                      "on-error": "#ffffff",
+                      "inverse-on-surface": "#eff1f3",
+                      "on-tertiary-fixed-variant": "#773205",
+                      "on-secondary": "#ffffff",
+                      "inverse-primary": "#b6c4ff",
+                      "surface-container-highest": "#e0e3e5",
+                      "error": "#ba1a1a",
+                      "on-surface": "#191c1e",
+                      "status-trending-over": "#f59e0b",
+                      "surface": "#f7f9fb",
+                      "wallet-gcash": "#007dfe",
+                      "on-secondary-container": "#fefcff",
+                      "on-error-container": "#93000a",
+                      "secondary": "#0058be",
+                      "on-background": "#191c1e",
+                      "surface-variant": "#e0e3e5",
+                      "error-container": "#ffdad6",
+                      "on-tertiary-container": "#f39461",
+                      "wallet-bpi": "#c8102e",
+                      "status-over-budget": "#ef4444",
+                      "secondary-fixed": "#d8e2ff",
+                      "tertiary-fixed": "#ffdbcb",
+                      "surface-tint": "#4059aa",
+                      "surface-container-low": "#f2f4f6",
+                      "wallet-maya": "#22c55e",
+                      "surface-dim": "#d8dadc",
+                      "tertiary": "#4b1c00",
+                      "inverse-surface": "#2d3133",
+                      "status-on-track": "#10b981",
+                      "primary-fixed-dim": "#b6c4ff",
+                      "tertiary-container": "#6e2c00",
+                      "secondary-container": "#2170e4",
+                      "on-primary-fixed-variant": "#264191",
+                      "primary": "#00236f",
+                      "surface-container-high": "#e6e8ea",
+                      "on-primary-container": "#90a8ff",
+                      "surface-container": "#eceef0",
+                      "surface-container-lowest": "#ffffff",
+                      "primary-fixed": "#dce1ff",
+                      "outline-variant": "#c5c5d3",
+                      "primary-container": "#1e3a8a",
+                      "on-primary": "#ffffff"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "gutter-mobile": "1rem",
+                      "stack-lg": "2rem",
+                      "stack-sm": "0.5rem",
+                      "margin-mobile": "1.25rem",
+                      "bottom-nav-height": "72px",
+                      "stack-md": "1rem"
+              },
+              "fontFamily": {
+                      "body-md": [
+                              "Manrope"
+                      ],
+                      "label-sm": [
+                              "Manrope"
+                      ],
+                      "label-lg": [
+                              "Manrope"
+                      ],
+                      "hero-currency-mobile": [
+                              "Manrope"
+                      ],
+                      "headline-md": [
+                              "Manrope"
+                      ],
+                      "hero-currency": [
+                              "Manrope"
+                      ],
+                      "headline-lg": [
+                              "Manrope"
+                      ],
+                      "body-lg": [
+                              "Manrope"
+                      ]
+              },
+              "fontSize": {
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "24px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "label-sm": [
+                              "12px",
+                              {
+                                      "lineHeight": "16px",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "label-lg": [
+                              "14px",
+                              {
+                                      "lineHeight": "20px",
+                                      "letterSpacing": "0.01em",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "hero-currency-mobile": [
+                              "40px",
+                              {
+                                      "lineHeight": "48px",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "headline-md": [
+                              "24px",
+                              {
+                                      "lineHeight": "32px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "hero-currency": [
+                              "48px",
+                              {
+                                      "lineHeight": "56px",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "headline-lg": [
+                              "32px",
+                              {
+                                      "lineHeight": "40px",
+                                      "fontWeight": "600"
+                              }
+                      ],
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "400"
+                              }
+                      ]
+              }
+            },
+          },
+        }
+      </script>
+<style>
+        body { font-family: 'Manrope', sans-serif; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background pb-bottom-nav-height selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- TopAppBar -->
+<header class="docked full-width top-0 bg-background dark:bg-background z-40 sticky">
+<div class="flex justify-between items-center px-margin-mobile h-16 w-full max-w-[720px] mx-auto">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-surface-container-high overflow-hidden shrink-0">
+<img alt="User profile photo" class="w-full h-full object-cover" data-alt="A close up studio portrait of an Asian professional freelancer, smiling gently. Soft, bright lighting highlights their face, with a clean, light blue background that matches a corporate and trustworthy modern UI aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCIRja_esJmu_5s5-Y-PLZM7hzYHj9y2k4xVW42HVTd3HqvM41RU0knk6FHbMZzE-qU03QRIWNyhVgXFHyD0wFBmfAn861rtAvpIvazObJxfFl4xlVA9dsF3lxaQ0g1AdCwXNCQWDtiYx24vsoqb-92XONaLLUxf8BSOE6nrfbfs4wjiRR80UHaORmF8NnKt9c-jI1bUvNr_MijZEBGC-WkrQPG87OT9Z2o4U0oiUPXUSM11cTNNZM9D6BW-EO8TwHq5Fpb6N7I6JKU"/>
+</div>
+<h1 class="font-headline-md text-headline-md-mobile font-bold text-primary dark:text-on-primary-container">Aquryu Vault</h1>
+</div>
+<button class="w-10 h-10 flex items-center justify-center rounded-full text-on-surface-variant dark:text-outline-variant hover:bg-surface-container-low dark:hover:bg-surface-container-highest transition-colors active:opacity-80 active:scale-95 transition-all">
+<span class="material-symbols-outlined" data-icon="notifications" style="font-variation-settings: 'FILL' 0;">notifications</span>
+</button>
+</div>
+</header>
+<main class="w-full max-w-[720px] mx-auto px-margin-mobile pt-4 pb-8 space-y-stack-lg">
+<!-- Tabs -->
+<section>
+<div class="flex bg-surface-container-low rounded-xl p-1">
+<button class="flex-1 py-2 text-center rounded-lg bg-surface-container-lowest shadow-[0_2px_4px_rgba(30,58,138,0.05)] font-label-lg text-label-lg text-primary transition-all">Weekly</button>
+<button class="flex-1 py-2 text-center rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-all">Monthly</button>
+<button class="flex-1 py-2 text-center rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:text-primary transition-all">Yearly</button>
+</div>
+</section>
+<!-- Summary Card -->
+<section>
+<div class="bg-surface-container-lowest rounded-xl p-6 shadow-[0_4px_12px_rgba(30,58,138,0.08)]">
+<div class="text-center mb-6">
+<p class="font-label-lg text-label-lg text-on-surface-variant mb-1 uppercase tracking-wider">Net Position</p>
+<h2 class="font-hero-currency-mobile text-hero-currency-mobile text-primary">+₱2,160</h2>
+</div>
+<div class="flex justify-between items-center border-t border-outline-variant pt-4">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant mb-1">Income</span>
+<span class="font-headline-md text-headline-md-mobile text-status-on-track font-semibold">₱4,500</span>
+</div>
+<div class="w-px h-8 bg-outline-variant"></div>
+<div class="flex flex-col text-right">
+<span class="font-label-sm text-label-sm text-on-surface-variant mb-1">Spent</span>
+<span class="font-headline-md text-headline-md-mobile text-on-background font-semibold">₱2,340</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Chart Section (Bento Grid Style) -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-stack-md">
+<!-- Bar Chart -->
+<section class="bg-surface-container-lowest rounded-xl p-5 shadow-[0_4px_12px_rgba(30,58,138,0.08)] flex flex-col h-full">
+<h3 class="font-label-lg text-label-lg text-on-surface-variant mb-4 uppercase tracking-wider">Activity</h3>
+<div class="flex-1 flex items-end justify-between gap-2 h-32 mt-auto">
+<!-- Bars -->
+<div class="flex flex-col items-center gap-2 flex-1">
+<div class="w-full bg-surface-container-high rounded-full h-24 relative overflow-hidden flex items-end justify-center">
+<div class="w-full bg-secondary-fixed-dim rounded-full h-[30%]"></div>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">M</span>
+</div>
+<div class="flex flex-col items-center gap-2 flex-1">
+<div class="w-full bg-surface-container-high rounded-full h-24 relative overflow-hidden flex items-end justify-center">
+<div class="w-full bg-secondary-fixed-dim rounded-full h-[60%]"></div>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">T</span>
+</div>
+<div class="flex flex-col items-center gap-2 flex-1">
+<div class="w-full bg-surface-container-high rounded-full h-24 relative overflow-hidden flex items-end justify-center">
+<div class="w-full bg-secondary-fixed-dim rounded-full h-[40%]"></div>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">W</span>
+</div>
+<div class="flex flex-col items-center gap-2 flex-1">
+<div class="w-full bg-surface-container-high rounded-full h-24 relative overflow-hidden flex items-end justify-center">
+<div class="w-full bg-primary rounded-full h-[80%]"></div> <!-- Active day -->
+</div>
+<span class="font-label-sm text-label-sm text-primary font-bold">T</span>
+</div>
+<div class="flex flex-col items-center gap-2 flex-1">
+<div class="w-full bg-surface-container-high rounded-full h-24 relative overflow-hidden flex items-end justify-center">
+<div class="w-full bg-secondary-fixed-dim rounded-full h-[20%]"></div>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">F</span>
+</div>
+<div class="flex flex-col items-center gap-2 flex-1">
+<div class="w-full bg-surface-container-high rounded-full h-24 relative overflow-hidden flex items-end justify-center">
+<div class="w-full bg-secondary-fixed-dim rounded-full h-[50%]"></div>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">S</span>
+</div>
+<div class="flex flex-col items-center gap-2 flex-1">
+<div class="w-full bg-surface-container-high rounded-full h-24 relative overflow-hidden flex items-end justify-center">
+<div class="w-full bg-secondary-fixed-dim rounded-full h-[10%]"></div>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">S</span>
+</div>
+</div>
+</section>
+<!-- Category Breakdown -->
+<section class="bg-surface-container-lowest rounded-xl p-5 shadow-[0_4px_12px_rgba(30,58,138,0.08)] flex flex-col h-full justify-between">
+<h3 class="font-label-lg text-label-lg text-on-surface-variant mb-4 uppercase tracking-wider">Top Categories</h3>
+<div class="space-y-4">
+<!-- Food -->
+<div class="flex flex-col gap-1">
+<div class="flex justify-between items-center">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-status-trending-over text-sm" data-icon="restaurant" style="font-variation-settings: 'FILL' 1;">restaurant</span>
+<span class="font-body-md text-body-md">Food</span>
+</div>
+<span class="font-label-lg text-label-lg text-on-background font-semibold">₱1,200</span>
+</div>
+<div class="w-full bg-surface-container-high rounded-full h-1.5 overflow-hidden">
+<div class="bg-status-trending-over h-full rounded-full" style="width: 51%"></div>
+</div>
+</div>
+<!-- Transport -->
+<div class="flex flex-col gap-1">
+<div class="flex justify-between items-center">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-sm" data-icon="directions_car" style="font-variation-settings: 'FILL' 1;">directions_car</span>
+<span class="font-body-md text-body-md">Transport</span>
+</div>
+<span class="font-label-lg text-label-lg text-on-background font-semibold">₱650</span>
+</div>
+<div class="w-full bg-surface-container-high rounded-full h-1.5 overflow-hidden">
+<div class="bg-secondary h-full rounded-full" style="width: 28%"></div>
+</div>
+</div>
+<!-- Shopping -->
+<div class="flex flex-col gap-1">
+<div class="flex justify-between items-center">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-tertiary text-sm" data-icon="shopping_bag" style="font-variation-settings: 'FILL' 1;">shopping_bag</span>
+<span class="font-body-md text-body-md">Shopping</span>
+</div>
+<span class="font-label-lg text-label-lg text-on-background font-semibold">₱490</span>
+</div>
+<div class="w-full bg-surface-container-high rounded-full h-1.5 overflow-hidden">
+<div class="bg-tertiary h-full rounded-full" style="width: 21%"></div>
+</div>
+</div>
+</div>
+</section>
+</div>
+<!-- Transaction List -->
+<section>
+<div class="flex justify-between items-center mb-4">
+<h3 class="font-label-lg text-label-lg text-on-surface-variant uppercase tracking-wider">Recent Transactions</h3>
+<button class="font-label-lg text-label-lg text-primary hover:underline">See All</button>
+</div>
+<div class="bg-surface-container-lowest rounded-xl shadow-[0_4px_12px_rgba(30,58,138,0.08)] overflow-hidden">
+<!-- Transaction 1 -->
+<div class="flex items-center justify-between p-4 border-b border-surface-container-high hover:bg-surface-container-low transition-colors cursor-pointer">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-status-trending-over/10 flex items-center justify-center text-status-trending-over shrink-0">
+<span class="material-symbols-outlined" data-icon="restaurant" style="font-variation-settings: 'FILL' 1;">restaurant</span>
+</div>
+<div>
+<p class="font-body-md text-body-md font-semibold text-on-background">Lunch</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Food • GCash</p>
+</div>
+</div>
+<div class="text-right">
+<p class="font-body-md text-body-md font-semibold text-on-background">-₱450</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">12:30 pm</p>
+</div>
+</div>
+<!-- Transaction 2 -->
+<div class="flex items-center justify-between p-4 border-b border-surface-container-high hover:bg-surface-container-low transition-colors cursor-pointer">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-secondary/10 flex items-center justify-center text-secondary shrink-0">
+<span class="material-symbols-outlined" data-icon="directions_car" style="font-variation-settings: 'FILL' 1;">directions_car</span>
+</div>
+<div>
+<p class="font-body-md text-body-md font-semibold text-on-background">Gas</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Transport • BPI</p>
+</div>
+</div>
+<div class="text-right">
+<p class="font-body-md text-body-md font-semibold text-on-background">-₱1,200</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">08:15 am</p>
+</div>
+</div>
+<!-- Transaction 3 -->
+<div class="flex items-center justify-between p-4 hover:bg-surface-container-low transition-colors cursor-pointer">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-status-on-track/10 flex items-center justify-center text-status-on-track shrink-0">
+<span class="material-symbols-outlined" data-icon="payments" style="font-variation-settings: 'FILL' 1;">payments</span>
+</div>
+<div>
+<p class="font-body-md text-body-md font-semibold text-on-background">Salary</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Income • BDO</p>
+</div>
+</div>
+<div class="text-right">
+<p class="font-body-md text-body-md font-semibold text-status-on-track">+₱15,000</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Yesterday</p>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 w-full z-50 rounded-t-xl md:hidden shadow-[0_-4px_12px_rgba(30,58,138,0.08)] bg-surface-container-lowest dark:bg-surface-dim">
+<div class="fixed bottom-0 left-0 w-full h-bottom-nav-height flex justify-around items-center px-4 pb-safe max-w-[720px] left-1/2 -translate-x-1/2">
+<!-- Log -->
+<button class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant px-4 py-1 hover:text-primary dark:hover:text-primary-fixed-dim group">
+<span class="material-symbols-outlined mb-1 group-hover:scale-110 transition-transform" data-icon="edit_note">edit_note</span>
+<span class="font-label-sm text-label-sm">Log</span>
+</button>
+<!-- Dashboard (Active) -->
+<button class="flex flex-col items-center justify-center bg-secondary-container text-on-secondary-container rounded-full px-4 py-1 scale-90 transition-transform duration-200">
+<span class="material-symbols-outlined mb-1" data-icon="dashboard" style="font-variation-settings: 'FILL' 1;">dashboard</span>
+<span class="font-label-sm text-label-sm">Dashboard</span>
+</button>
+<!-- Reports -->
+<button class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant px-4 py-1 hover:text-primary dark:hover:text-primary-fixed-dim group">
+<span class="material-symbols-outlined mb-1 group-hover:scale-110 transition-transform" data-icon="analytics">analytics</span>
+<span class="font-label-sm text-label-sm">Reports</span>
+</button>
+<!-- Wisp -->
+<button class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant px-4 py-1 hover:text-primary dark:hover:text-primary-fixed-dim group">
+<span class="material-symbols-outlined mb-1 group-hover:scale-110 transition-transform" data-icon="auto_awesome">auto_awesome</span>
+<span class="font-label-sm text-label-sm">Wisp</span>
+</button>
+</div>
+</nav>
+</body></html>

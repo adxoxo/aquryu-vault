@@ -1,0 +1,33 @@
+.DS_Store
+node_modules
+/build
+/.svelte-kit
+/package
+.vercel
+.wrangler
+.env
+.env.*
+!.env.example
+!.env.test
+vite.config.js.timestamp-*
+vite.config.ts.timestamp-*
+
+# Windows "mark of the web" sidecar files
+*Zone.Identifier
+
+# internal build/design docs (kept locally, not published)
+CLAUDE.md
+ARCHITECTURE.md
+BUILDPLAN.md
+BUILD-PLAN.md
+DESIGN.md
+DEPLOY.md
+PRODUCT.md
+qa-notes.md
+
+# local tooling / skills (not part of the shipped app)
+*.skill
+.claude/
+.impeccable/
+skills-import/
+docs/superpowers/
