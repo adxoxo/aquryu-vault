@@ -9,6 +9,9 @@
  * Cache policy: one fetch per Manila calendar day. On weekends and holidays
  * BSP doesn't publish, Fexant keeps returning the last business-day rate, and
  * that is what gets cached — exactly the BIR-expected behavior.
+ *
+ * Temporary: when settings.manual_rate is true the user types the rate in
+ * Settings and this route hands that rate straight back, no Fexant call.
  */
 import { json } from '@sveltejs/kit';
 import { createClient } from '@supabase/supabase-js';
@@ -64,8 +67,22 @@ export const GET: RequestHandler = async ({ request }) => {
 	const today = manilaToday();
 	const { data: settings } = await supabase
 		.from('settings')
-		.select('cached_bsp_rate, bsp_rate_date')
+		.select('cached_bsp_rate, bsp_rate_date, manual_rate')
 		.maybeSingle();
+
+	// Temporary manual override: the user is the rate source. Never call Fexant
+	// and never overwrite what they typed, whatever day it is.
+	if (settings?.manual_rate) {
+		if (!settings.cached_bsp_rate) {
+			return json({ error: 'no manual rate set yet' }, { status: 503 });
+		}
+		return json({
+			rate: settings.cached_bsp_rate,
+			date: settings.bsp_rate_date,
+			manual: true,
+			stale: false
+		});
+	}
 
 	if (settings?.cached_bsp_rate && settings.bsp_rate_date === today) {
 		return json({ rate: settings.cached_bsp_rate, date: today, stale: false });

@@ -47,6 +47,8 @@ export class Vault {
 	settings = $state<Settings | null>(null);
 	pending = $state<PendingTransaction[]>([]);
 	online = $state(true);
+	/** The last rate came from cache, not a fresh fetch. */
+	rateStale = $state(false);
 	loading = $state(true);
 	loadError = $state<string | null>(null);
 
@@ -264,7 +266,8 @@ export class Vault {
 				headers: { Authorization: `Bearer ${token}` }
 			});
 			if (!res.ok) return;
-			const { rate, date } = await res.json();
+			const { rate, date, stale } = await res.json();
+			this.rateStale = stale === true;
 			if (this.settings && rate) {
 				this.settings = { ...this.settings, cached_bsp_rate: rate, bsp_rate_date: date };
 			}
@@ -283,6 +286,7 @@ export class Vault {
 		this.settings = null;
 		this.pending = [];
 		this.online = true;
+		this.rateStale = false;
 		this.loading = true;
 		this.loadError = null;
 	}

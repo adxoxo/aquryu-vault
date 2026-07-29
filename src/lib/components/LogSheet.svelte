@@ -69,6 +69,7 @@
 
 	let minorUnits = $derived(parseAmountToMinorUnits(input));
 	let rate = $derived(vault.settings?.cached_bsp_rate ?? null);
+	let rateLabel = $derived(vault.settings?.manual_rate ? 'Manual rate' : 'BSP rate');
 	let usdMode = $derived(type === 'income' && currency === 'USD');
 	let convertedCentavos = $derived(
 		usdMode && minorUnits && rate ? usdCentsToCentavos(minorUnits, rateToMicro(rate)) : null
@@ -240,12 +241,12 @@
 				{#if convertedCentavos}
 					= {formatCentavos(convertedCentavos)} at {rate} ({vault.settings?.bsp_rate_date})
 				{:else}
-					BSP rate {rate} · {vault.settings?.bsp_rate_date}
+					{rateLabel} {rate} · {vault.settings?.bsp_rate_date}
 				{/if}
 			</p>
 		{:else if type === 'income' && !rate}
 			<p class="mt-1 text-label-sm text-on-surface-variant">
-				USD entry needs today's BSP rate — connect once to fetch it
+				USD entry needs a rate. Connect once to fetch it, or set one in Settings.
 			</p>
 		{/if}
 

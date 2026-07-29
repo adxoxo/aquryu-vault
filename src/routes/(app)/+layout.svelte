@@ -3,6 +3,7 @@
 	import { goto } from '$app/navigation';
 	import BottomNav from '$lib/components/BottomNav.svelte';
 	import SettingsSheet from '$lib/components/SettingsSheet.svelte';
+	import { planner } from '$lib/planner.svelte';
 	import { supabase } from '$lib/supabase';
 	import { vault } from '$lib/vault.svelte';
 	import { wisp } from '$lib/wisp.svelte';
@@ -24,6 +25,7 @@
 				}
 				vault.reset();
 				wisp.reset();
+				planner.reset();
 				goto('/login');
 			}
 		});

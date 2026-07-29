@@ -9,7 +9,8 @@ const account = (id: string, name: string, start: number): Account => ({
 const food: Category = { id: 'c1', user_id: 'u', name: 'Food', icon: 'restaurant', is_archived: false, created_at: '' };
 const settings: Settings = {
 	user_id: 'u', weekly_budget_target_centavos: 500000, default_account_id: null,
-	cached_bsp_rate: null, bsp_rate_date: null, main_currency: 'PHP', created_at: ''
+	cached_bsp_rate: null, bsp_rate_date: null, manual_rate: false, main_currency: 'PHP',
+	weekly_food_floor_centavos: 150000, weekly_enjoyment_floor_centavos: 50000, created_at: ''
 };
 const now = new Date(2026, 6, 8, 12, 0, 0); // Wed 2026-07-08
 const spend = (acc: string, amount: number): Transaction => ({

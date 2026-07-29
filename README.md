@@ -10,6 +10,7 @@ built for a freelancer earning in php and usd across gcash, maya, gotyme, bpi, b
 - multi-wallet balances that stay correct, derived from a starting balance plus every transaction.
 - multi-currency: php base, usd income converted at the official bsp rate captured at log time (never retroactively recomputed).
 - voice logging: speak an entry, it is transcribed and parsed into a structured transaction, with a one-line confirm before it commits. handles natural and taglish speech.
+- a weekly plan: standing income, standing costs and goals turned into a weekly budget by pure arithmetic, no ai.
 - wisp, a chat assistant over your own numbers.
 - weekly report digest.
 - offline logging that reconciles when the connection returns.

@@ -8,7 +8,10 @@ const settings: Settings = {
 	default_account_id: null,
 	cached_bsp_rate: null,
 	bsp_rate_date: null,
+	manual_rate: false,
 	main_currency: 'PHP',
+	weekly_food_floor_centavos: 150000,
+	weekly_enjoyment_floor_centavos: 50000,
 	created_at: ''
 };
 const food: Category = { id: 'c1', user_id: 'u', name: 'Food', icon: 'restaurant', is_archived: false, created_at: '' };

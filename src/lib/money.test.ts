@@ -3,6 +3,7 @@ import {
 	formatCentavos,
 	formatSigned,
 	parseAmountToMinorUnits,
+	parseRateInput,
 	rateToMicro,
 	usdCentsToCentavos
 } from './money';
@@ -40,6 +41,25 @@ describe('parseAmountToMinorUnits', () => {
 		expect(parseAmountToMinorUnits('1.234')).toBeNull();
 		expect(parseAmountToMinorUnits('1,000')).toBeNull();
 		expect(parseAmountToMinorUnits('-5')).toBeNull();
+	});
+});
+
+describe('parseRateInput', () => {
+	it('accepts a typed rate up to six decimals', () => {
+		expect(parseRateInput('61.7')).toBe(61.7);
+		expect(parseRateInput('58')).toBe(58);
+		expect(parseRateInput(' 58.437555 ')).toBe(58.437555);
+	});
+	it('rejects what the conversion math cannot use', () => {
+		expect(parseRateInput('')).toBeNull();
+		// numeric(12,6) tops out at 999999.999999; anything larger would only fail
+		// later, as a raw Postgres overflow.
+		expect(parseRateInput('999999.999999')).toBe(999999.999999);
+		expect(parseRateInput('1000000')).toBeNull();
+		expect(parseRateInput('0')).toBeNull();
+		expect(parseRateInput('-61.7')).toBeNull();
+		expect(parseRateInput('61.7 php')).toBeNull();
+		expect(parseRateInput('58.4375551')).toBeNull();
 	});
 });
 

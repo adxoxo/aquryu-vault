@@ -14,6 +14,19 @@ export function startOfDay(d: Date): Date {
 	return new Date(d.getFullYear(), d.getMonth(), d.getDate());
 }
 
+/** Inverse of localDayKey: "2026-07-31" → local midnight on that day. */
+export function parseDayKey(key: string): Date {
+	const [y, m, d] = key.split('-').map(Number);
+	return new Date(y, m - 1, d);
+}
+
+/** `days` after `d`, at local midnight. */
+export function addDays(d: Date, days: number): Date {
+	const next = startOfDay(d);
+	next.setDate(next.getDate() + days);
+	return next;
+}
+
 export function startOfWeek(d: Date): Date {
 	const day = startOfDay(d);
 	const dow = (day.getDay() + 6) % 7; // Monday = 0

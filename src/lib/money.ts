@@ -36,6 +36,19 @@ export function parseAmountToMinorUnits(input: string): number | null {
 }
 
 /**
+ * A hand-typed USD→PHP rate → the number stored on settings.cached_bsp_rate.
+ * Bounded to numeric(12,6), the column's actual type: up to 6 integer digits
+ * and 6 decimals. Anything larger would pass validation here and then come back
+ * as a raw Postgres overflow, so it is rejected at the input instead.
+ */
+export function parseRateInput(input: string): number | null {
+	const s = input.trim();
+	if (!/^\d{1,6}(\.\d{1,6})?$/.test(s)) return null;
+	const rate = Number(s);
+	return rate > 0 ? rate : null;
+}
+
+/**
  * A BSP rate (e.g. 58.437, as number or string) → integer micro-units.
  * String path is digit manipulation, so no float error can enter.
  */

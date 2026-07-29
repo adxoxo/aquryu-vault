@@ -73,7 +73,7 @@
 				{#if transaction.original_amount_usd_cents && transaction.bsp_rate_used}
 					<p class="text-label-sm text-on-surface-variant">
 						from ${(transaction.original_amount_usd_cents / 100).toLocaleString('en-PH')} at
-						₱{transaction.bsp_rate_used} (BSP, {transaction.occurred_at.slice(0, 10)})
+						₱{transaction.bsp_rate_used} · {transaction.occurred_at.slice(0, 10)}
 					</p>
 				{/if}
 			</div>
