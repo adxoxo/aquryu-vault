@@ -21,14 +21,14 @@ built for a freelancer earning in php and usd across gcash, maya, gotyme, bpi, b
 - sveltekit (svelte 5), built as an installable pwa
 - supabase (postgres, email auth, row-level security)
 - cloudflare pages + serverless functions
-- groq for voice: whisper large v3 turbo for transcription, llama for parsing and for wisp
+- groq whisper large v3 turbo for voice transcription; deepseek for parsing and for wisp (llama on groq when no deepseek key is set)
 - fexant for the official bsp usd to php rate
 
-api keys for groq and fexant never reach the browser; they live only in serverless functions. the supabase anon key is the only client-side key, safe by design under row-level security.
+api keys for groq, deepseek and fexant never reach the browser; they live only in serverless functions. the supabase anon key is the only client-side key, safe by design under row-level security.
 
 ## running locally
 
-copy `.env.example` to `.env.local` and fill in your supabase and groq keys, then:
+copy `.env.example` to `.env.local` and fill in your supabase, groq and deepseek keys, then:
 
 ```
 npm install
